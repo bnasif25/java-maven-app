@@ -2,6 +2,8 @@
 
 small java + spring boot app I used to build out a full CI/CD pipeline with Jenkins on my homelab. every push gets built with maven, packaged as a docker image, pushed to my private nexus registry and deployed to a local k3d cluster. no manual steps.
 
+full setup notes from building the whole thing: [WALKTHROUGH.md](WALKTHROUGH.md)
+
 ## how it fits together
 
 ```
